@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#fff7dc">
+  <meta name="description" content="Catling is an iOS survival game by Takayasu Kato. Dodge mice, collect cheese and time your next volley. Find support and privacy information here.">
+  <title>Catling - Cheese Survival</title>
+  <link rel="icon" href="catling.png">
+  <style>
+    * { box-sizing: border-box }
+    body {
+      margin: 0; color: #37231c; background: #fff7dc;
+      font: 1.125rem/1.55 ui-rounded, "Avenir Next", system-ui, sans-serif;
+      min-height: 100vh; min-height: 100svh; display: grid; place-items: center;
+    }
+    main {
+      padding: clamp(1.5rem, 6vw, 5rem); max-width: 68rem;
+      display: grid; align-items: center; grid-template-columns: 4fr 5fr;
+      gap: clamp(2rem, 6vw, 5rem);
+    }
+    img {
+      display: block; width: 100%; height: auto; border-radius: 24%;
+      border: 4px solid #37231c; box-shadow: 0 8px #37231c;
+      transform: rotate(-4deg);
+    }
+    h1 { margin: 0; font-size: clamp(3.75rem, 9vw, 6.5rem); line-height: 1; letter-spacing: -.06em }
+    h1 span {
+      display: block; margin-top: .65rem; color: #155e64;
+      text-transform: uppercase; font-size: clamp(1rem, 2.1vw, 1.4rem); letter-spacing: .105em;
+    }
+    p { margin: 1.6rem 0; max-width: 40ch; text-wrap: pretty }
+    a { color: #145c61; font-weight: 700; text-underline-offset: .2em }
+    a:focus-visible { outline: 4px solid #be4818; outline-offset: 6px }
+    .support {
+      display: inline-block; padding: .7rem 1.3rem; text-decoration: none;
+      color: white; background: #166368; border: 2px solid #37231c;
+      border-radius: .8rem; box-shadow: 0 4px #37231c;
+    }
+    .support:hover { background: #0e4d51 }
+    footer { margin-top: 2rem; font-size: .9rem }
+    @media (max-width: 44rem) {
+      main { grid-template-columns: 1fr; text-align: center; padding-block: 2.5rem }
+      img { width: min(54vw, 14rem); margin-inline: auto }
+      p { margin-inline: auto }
+    }
+    @media (max-width: 44rem) and (max-height: 45rem) {
+      main { padding: 1.25rem; gap: 1.25rem }
+      img { width: min(50vw, 28svh) }
+      h1 { font-size: 3rem }
+      p { margin-block: 1rem; font-size: 1rem; line-height: 1.45 }
+      footer { margin-top: 1rem }
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <img src="catling.png" width="1024" height="1024" alt="An orange and white kitten surrounded by spinning cheese">
+    <section>
+      <h1>Catling<span>Cheese Survival</span></h1>
+      <p>Your cheese is both your shield and your ammo. Dodge the mice, aim a single wedge or fire everything at once. Can you collect more before the next wave catches you?</p>
+      <a class="support" href="https://sites.google.com/view/catling-cheese-survival/catling-cheese-survival-privacy-policy">Support &amp; Privacy ↗</a>
+      <footer>A game for iOS by <a href="mailto:takayasuu.app@gmail.com">Takayasu Kato</a></footer>
+    </section>
+  </main>
+</body>
+</html>
